@@ -1,21 +1,21 @@
 [
   {
-  "id": 1,
-  "slug": "materiales-laboratorio-preciso-seguro",
-  "titulo": "Materiales de laboratorio esenciales para un trabajo preciso y seguro",
-  "resumen": "En cualquier entorno de investigación o análisis clínico, la calidad de los resultados depende directamente de dos factores críticos: la pericia del analista y la calidad de sus herramientas.",
-  "fecha": "2026-03-31",
-  "categoria": "Insumos",
-  "imagen": "img/blog/articulo1.jpg",
-  "lectura": "5 min",
-  "metaDescripcion": "Contar con los materiales de laboratorio adecuados no solo garantiza la exactitud de las mediciones, sino que también protege la integridad física del personal.",
-  "keywords": "Materiales de laboratorio, exactitud, mediciones, precisión, volumétrico, graduada, matraces aforados, probetas graduadas, balanzas, potenciómetros, agitadores, centrífugas, autoclaves, Ecuador",
+    "id": 1,
+    "slug": "materiales-laboratorio-preciso-seguro",
+    "titulo": "Materiales de laboratorio esenciales para un trabajo preciso y seguro",
+    "resumen": "En cualquier entorno de investigación o análisis clínico, la calidad de los resultados depende directamente de dos factores críticos: la pericia del analista y la calidad de sus herramientas.",
+    "fecha": "2026-03-31",
+    "categoria": "Insumos",
+    "imagen": "img/blog/articulo1.jpg",
+    "lectura": "5 min",
+    "metaDescripcion": "Contar con los materiales de laboratorio adecuados no solo garantiza la exactitud de las mediciones, sino que también protege la integridad física del personal.",
+    "keywords": "Materiales de laboratorio, exactitud, mediciones, precisión, volumétrico, graduada, matraces aforados, probetas graduadas, balanzas, potenciómetros, agitadores, centrífugas, autoclaves, Ecuador",
     "contenido": [
       {
         "tipo": "parrafo",
         "texto": "En cualquier entorno de investigación o análisis clínico, la calidad de los resultados depende directamente de dos factores críticos: la pericia del analista y la calidad de sus herramientas. Contar con los <strong>materiales de laboratorio</strong> adecuados no solo garantiza la exactitud de las mediciones, sino que también protege la integridad física del personal."
       },
-            {
+      {
         "tipo": "parrafo",
         "texto": "En este artículo, presentamos una revisión detallada de los instrumentos y equipos que no pueden faltar en un laboratorio moderno para asegurar un flujo de trabajo eficiente, preciso y, sobre todo, seguro."
       },
@@ -134,20 +134,37 @@
         "tipo": "parrafo",
         "texto": "¿Busca renovar el inventario de su laboratorio? Revise nuestro <a href='productos.html'>catálogo de productos</a>, equipe su laboratorio con tecnología de vanguardia en Ecuador."
       }
+    ],
+    "faq": [
+      {
+        "pregunta": "¿Qué diferencia hay entre una pipeta volumétrica y una pipeta graduada?",
+        "respuesta": "La pipeta volumétrica transfiere un único volumen fijo con muy alta exactitud, por eso se usa en soluciones estándar y titulaciones. La pipeta graduada permite medir volúmenes variables, pero con una exactitud menor."
+      },
+      {
+        "pregunta": "¿Cuándo se debe usar un matraz aforado en lugar de una probeta?",
+        "respuesta": "El matraz aforado se usa cuando se necesita preparar un volumen exacto, como en soluciones patrón. La probeta es adecuada para mediciones rápidas en las que se admite un margen de error mayor."
+      },
+      {
+        "pregunta": "¿Cada cuánto se deben calibrar las balanzas y los pH-metros?",
+        "respuesta": "El pH-metro debe calibrarse con soluciones tampón antes de cada jornada o serie de mediciones. Las balanzas analíticas deben verificarse con pesas patrón de forma rutinaria y ser calibradas por técnicos especializados según el plan de calidad del laboratorio, normalmente al menos una vez al año."
+      },
+      {
+        "pregunta": "¿Cuál es el equipo de protección personal básico en un laboratorio?",
+        "respuesta": "Guantes de nitrilo, gafas de seguridad de policarbonato, bata de algodón y calzado cerrado. Para sustancias volátiles o corrosivas se debe trabajar además dentro de una campana de extracción."
+      }
     ]
   },
-
   {
-  "id": 2,
-  "slug": "uso-cloruro-sodio-soluciones-quimicas",
-  "titulo": "Cómo se utiliza el cloruro de sodio en soluciones químicas",
-  "resumen": "El cloruro de sodio (NaCl), conocido comúnmente como sal de mesa, es mucho más que un condimento. En el ámbito científico, es uno de los reactivos más versátiles y fundamentales.",
-  "fecha": "2026-03-31",
-  "categoria": "Reactivos",
-  "imagen": "img/blog/articulo2.jpg",
-  "lectura": "5 min",
-  "metaDescripcion": "Cómo se utiliza el cloruro de sodio en soluciones químicas, sus aplicaciones en el laboratorio.",
-  "keywords": "Cloruro de Sodio, laboratorio, NaCl, Soluciones Patrón, Solución Salina Fisiológica, Ecuador",
+    "id": 2,
+    "slug": "uso-cloruro-sodio-soluciones-quimicas",
+    "titulo": "Cómo se utiliza el cloruro de sodio en soluciones químicas",
+    "resumen": "El cloruro de sodio (NaCl), conocido comúnmente como sal de mesa, es mucho más que un condimento. En el ámbito científico, es uno de los reactivos más versátiles y fundamentales.",
+    "fecha": "2026-03-31",
+    "categoria": "Reactivos",
+    "imagen": "img/blog/articulo2.jpg",
+    "lectura": "5 min",
+    "metaDescripcion": "Cómo se utiliza el cloruro de sodio en soluciones químicas, sus aplicaciones en el laboratorio.",
+    "keywords": "Cloruro de Sodio, laboratorio, NaCl, Soluciones Patrón, Solución Salina Fisiológica, Ecuador",
     "contenido": [
       {
         "tipo": "parrafo",
@@ -221,7 +238,7 @@
         "tipo": "titulo",
         "texto": "Consideraciones de Seguridad y Almacenamiento"
       },
-            {
+      {
         "tipo": "parrafo",
         "texto": "Aunque el cloruro de sodio es de baja toxicidad, su manejo en el laboratorio requiere buenas prácticas:"
       },
@@ -241,23 +258,41 @@
         "tipo": "parrafo",
         "texto": "El <strong>cloruro de sodio</strong> en soluciones químicas es un componente básico pero crítico. Su capacidad para regular la presión osmótica, actuar como electrolito y servir en análisis volumétricos lo convierte en una herramienta insustituible en cualquier laboratorio."
       },
-            {
+      {
         "tipo": "parrafo",
         "texto": "Si busca reactivos de alta calidad o equipos para la preparación de soluciones, en <strong>Labsupply</strong> ofrecemos los mejores insumos para garantizar la precisión de sus experimentos. Revise nuestro <a href='productos.html'>catálogo de productos</a> y equipe su laboratorio con insumos de calidad en Ecuador."
+      }
+    ],
+    "faq": [
+      {
+        "pregunta": "¿Cuánto cloruro de sodio se necesita para preparar 1 L de solución 0.1 M?",
+        "respuesta": "Se necesitan 5.844 g de NaCl, resultado de multiplicar 0.1 mol/L × 1 L × 58.44 g/mol. Se disuelven en agua destilada y se completa el volumen hasta el aforo en un matraz de 1 L."
+      },
+      {
+        "pregunta": "¿Por qué la solución salina fisiológica se prepara al 0.9%?",
+        "respuesta": "Porque a esa concentración la solución es isotónica respecto a los fluidos corporales humanos, por lo que no provoca que las células ganen ni pierdan agua."
+      },
+      {
+        "pregunta": "¿Qué grado de cloruro de sodio se debe usar en análisis químicos?",
+        "respuesta": "Se recomienda NaCl de grado reactivo (ACS) o superior, para evitar que las impurezas interfieran en los resultados, especialmente cuando se usa como patrón en argentometría."
+      },
+      {
+        "pregunta": "¿Cómo se debe almacenar el cloruro de sodio en el laboratorio?",
+        "respuesta": "En recipientes herméticos y en un lugar seco, ya que es higroscópico y la humedad absorbida altera los pesajes de precisión."
       }
     ]
   },
   {
-  "id": 3,
-  "slug": "guia-ácido-clorhídrico-aplicaciones-precauciones",
-  "titulo": "Guía completa sobre ácido clorhídrico: aplicaciones y precauciones",
-  "resumen": "El ácido clorhídrico es uno de los reactivos químicos más importantes y ampliamente utilizados en laboratorios, industrias y aplicaciones científicas a nivel mundial. Conocido también como ácido muriático en su forma comercial.",
-  "fecha": "2025-11-20",
-  "categoria": "Reactivos",
-  "imagen": "img/blog/articulo3.jpg",
-  "lectura": "5 min",
-  "metaDescripcion": "Propiedades, aplicaciones, medidas de seguridad y todo lo que necesita saber para trabajar con el ácido clorhídrico.",
-  "keywords": "ácido clorhídrico, reactivo, químico, ácido muriático, HCI, síntesis química, pH, ácido base, extracción, purificación, Ecuador",
+    "id": 3,
+    "slug": "guia-ácido-clorhídrico-aplicaciones-precauciones",
+    "titulo": "Guía completa sobre ácido clorhídrico: aplicaciones y precauciones",
+    "resumen": "El ácido clorhídrico es uno de los reactivos químicos más importantes y ampliamente utilizados en laboratorios, industrias y aplicaciones científicas a nivel mundial. Conocido también como ácido muriático en su forma comercial.",
+    "fecha": "2025-11-20",
+    "categoria": "Reactivos",
+    "imagen": "img/blog/articulo3.jpg",
+    "lectura": "5 min",
+    "metaDescripcion": "Propiedades, aplicaciones, medidas de seguridad y todo lo que necesita saber para trabajar con el ácido clorhídrico.",
+    "keywords": "ácido clorhídrico, reactivo, químico, ácido muriático, HCI, síntesis química, pH, ácido base, extracción, purificación, Ecuador",
     "contenido": [
       {
         "tipo": "parrafo",
@@ -319,11 +354,11 @@
         "texto": "<strong>Extracción y purificación:</strong> Empleado en técnicas de extracción líquido-líquido y precipitación selectiva de compuestos."
       },
       {
-      "tipo": "titulo",
+        "tipo": "titulo",
         "texto": "Aplicaciones industriales del ácido clorhídrico"
       },
       {
-      "tipo": "titulo",
+        "tipo": "titulo",
         "texto": "Industria metalúrgica"
       },
       {
@@ -343,7 +378,7 @@
         "texto": "<strong>Refinación de minerales:</strong> Extracción de metales preciosos y procesamiento de minerales metálicos."
       },
       {
-      "tipo": "titulo",
+        "tipo": "titulo",
         "texto": "Tratamiento de aguas"
       },
       {
@@ -356,7 +391,7 @@
         ]
       },
       {
-      "tipo": "titulo",
+        "tipo": "titulo",
         "texto": "Industria alimentaria"
       },
       {
@@ -372,8 +407,8 @@
           "Producción de aminoácidos como lisina y glutamato monosódico."
         ]
       },
-            {
-      "tipo": "titulo",
+      {
+        "tipo": "titulo",
         "texto": "Sector petroquímico y petrolero"
       },
       {
@@ -497,19 +532,37 @@
         "tipo": "parrafo",
         "texto": "<strong>¿Necesita ácido clorhídrico de calidad certificada para su laboratorio?</strong> Contáctanos para asesoría técnica personalizada y encuentre el grado de pureza ideal para sus aplicaciones específicas. En <strong>Labsupply</strong> Ecuador, la seguridad y calidad son nuestra prioridad."
       }
+    ],
+    "faq": [
+      {
+        "pregunta": "¿El ácido clorhídrico y el ácido muriático son lo mismo?",
+        "respuesta": "Sí, ambos son soluciones acuosas de cloruro de hidrógeno (HCl). El nombre ácido muriático se usa para el producto comercial o técnico, que suele tener más impurezas que el ácido clorhídrico de grado reactivo."
+      },
+      {
+        "pregunta": "¿Cómo se diluye el ácido clorhídrico concentrado de forma segura?",
+        "respuesta": "Siempre se añade el ácido lentamente sobre el agua, nunca al revés, trabajando dentro de una campana de extracción y con el equipo de protección personal adecuado."
+      },
+      {
+        "pregunta": "¿Qué guantes se deben usar para manipular ácido clorhídrico?",
+        "respuesta": "Guantes resistentes a ácidos, como nitrilo, neopreno o PVC. No se deben usar guantes de látex."
+      },
+      {
+        "pregunta": "¿Cómo se almacena correctamente el ácido clorhídrico?",
+        "respuesta": "En recipientes de polietileno o vidrio resistente, en áreas frescas, secas y bien ventiladas, y separado de bases fuertes, metales reactivos y agentes oxidantes."
+      }
     ]
   },
   {
-  "id": 4,
-  "slug": "peróxido-hidrógeno-desinfección-investigación-cientifica",
-  "titulo": "Peróxido de hidrógeno: de la desinfección a la investigación científica",
-  "resumen": "El peróxido de hidrógeno es uno de los compuestos químicos más versátiles y ampliamente utilizados tanto en entornos domésticos como en laboratorios científicos.",
-  "fecha": "2025-11-05",
-  "categoria": "Reactivos",
-  "imagen": "img/blog/articulo4.jpg",
-  "lectura": "5 min",
-  "metaDescripcion": "Con la fórmula química H₂O₂, este líquido incoloro ha revolucionado desde procedimientos de desinfección básicos hasta complejos protocolos de investigación científica.",
-  "keywords": "peŕoxido de hidrógeno, H₂O₂, oxidante elevado, estabilidad controlada, microbiología, tratamiento de aguas, Ecuador",
+    "id": 4,
+    "slug": "peróxido-hidrógeno-desinfección-investigación-cientifica",
+    "titulo": "Peróxido de hidrógeno: de la desinfección a la investigación científica",
+    "resumen": "El peróxido de hidrógeno es uno de los compuestos químicos más versátiles y ampliamente utilizados tanto en entornos domésticos como en laboratorios científicos.",
+    "fecha": "2025-11-05",
+    "categoria": "Reactivos",
+    "imagen": "img/blog/articulo4.jpg",
+    "lectura": "5 min",
+    "metaDescripcion": "Con la fórmula química H₂O₂, este líquido incoloro ha revolucionado desde procedimientos de desinfección básicos hasta complejos protocolos de investigación científica.",
+    "keywords": "peŕoxido de hidrógeno, H₂O₂, oxidante elevado, estabilidad controlada, microbiología, tratamiento de aguas, Ecuador",
     "contenido": [
       {
         "tipo": "parrafo",
@@ -562,7 +615,7 @@
         ]
       },
       {
-      "tipo": "titulo",
+        "tipo": "titulo",
         "texto": "Ventajas sobre otros desinfectantes"
       },
       {
@@ -570,11 +623,11 @@
         "texto": "A diferencia del cloro y otros químicos agresivos, el peróxido de hidrógeno no genera subproductos tóxicos ni residuos peligrosos. Esto lo hace especialmente valioso en laboratorios donde la contaminación cruzada debe minimizarse absolutamente."
       },
       {
-      "tipo": "titulo",
+        "tipo": "titulo",
         "texto": "Peróxido de hidrógeno en investigación científica"
       },
       {
-      "tipo": "titulo",
+        "tipo": "titulo",
         "texto": "Biología molecular y celular"
       },
       {
@@ -594,7 +647,7 @@
         "texto": "<strong>Cultivos celulares:</strong> En concentraciones controladas, se emplea para evaluar la resistencia celular y desarrollar terapias contra el daño oxidativo."
       },
       {
-      "tipo": "titulo",
+        "tipo": "titulo",
         "texto": "Química analítica"
       },
       {
@@ -611,7 +664,7 @@
         ]
       },
       {
-      "tipo": "titulo",
+        "tipo": "titulo",
         "texto": "Microbiología"
       },
       {
@@ -628,11 +681,11 @@
         ]
       },
       {
-      "tipo": "titulo",
+        "tipo": "titulo",
         "texto": "Aplicaciones industriales y ambientales"
       },
       {
-      "tipo": "titulo",
+        "tipo": "titulo",
         "texto": "Tratamiento de aguas"
       },
       {
@@ -686,7 +739,7 @@
       {
         "tipo": "parrafo",
         "texto": "En <strong>LabSupply</strong>, entendemos las exigencias del trabajo científico y ofrecemos soluciones integrales en reactivos químicos y productos de laboratorio, incluyendo peróxido de hidrógeno en diversos grados de pureza para satisfacer los más altos estándares de calidad."
-      },         
+      },
       {
         "tipo": "titulo",
         "texto": "Conclusión"
@@ -707,19 +760,37 @@
         "tipo": "parrafo",
         "texto": "<strong>¿Necesita ácido clorhídrico de calidad certificada para su laboratorio?</strong> Contáctenos para recibir asesoría personalizada sobre el grado y concentración ideal para sus aplicaciones específicas."
       }
+    ],
+    "faq": [
+      {
+        "pregunta": "¿Cuál es la diferencia entre el agua oxigenada y el peróxido de hidrógeno de laboratorio?",
+        "respuesta": "Ambos son peróxido de hidrógeno (H₂O₂). El agua oxigenada de uso doméstico tiene una concentración baja (3-6%), mientras que en el laboratorio se emplean concentraciones mayores, como el 30%, y grados de pureza controlados."
+      },
+      {
+        "pregunta": "¿Por qué el peróxido de hidrógeno se guarda en envases opacos?",
+        "respuesta": "Porque se descompone en agua y oxígeno con la luz y el calor. Un almacenamiento adecuado, protegido de la luz y en un lugar fresco, mantiene su concentración y efectividad."
+      },
+      {
+        "pregunta": "¿Para qué se usa el peróxido de hidrógeno en microbiología?",
+        "respuesta": "Entre otros usos, en la prueba de catalasa para identificar bacterias: la formación de burbujas al añadir H₂O₂ a una colonia indica que el microorganismo produce la enzima catalasa."
+      },
+      {
+        "pregunta": "¿El peróxido de hidrógeno deja residuos tóxicos al desinfectar?",
+        "respuesta": "No. Al descomponerse se convierte en agua y oxígeno, por lo que no genera subproductos tóxicos como ocurre con algunos desinfectantes clorados."
+      }
     ]
   },
- {
-  "id": 5,
-  "slug": "pirogalol-metodo-monier-williams-acido-sulfurico-nitrico",
-  "titulo": "Método Monier-Williams Optimizado: Determinación de Metabisulfito y Sulfitos en Alimentos",
-  "resumen": "El método de Monier-Williams (normalizado bajo la norma AOAC 990.28) es el estándar de referencia analítico más utilizado para cuantificar sulfitos libres y combinados (expresados como metabisulfito de sodio o dióxido de azufre, SO2) en matrices complejas como alimentos, bebidas, mariscos y productos agroindustriales.",
-  "fecha": "2026-08-03",
-  "categoria": "Reactivos",
-  "imagen": "img/blog/articulo5.jpg",
-  "lectura": "5 min",
-  "metaDescripcion": "Aprende cómo funciona el Método Monier-Williams (AOAC 990.28) para determinar metabisulfito y sulfitos en alimentos, sus reactivos y fundamento químico.",
-  "keywords": "pirogalol, acido sulfurico, acido nitrico, metodo, monier, williams, metabisulfito, reactivos, Ecuador",
+  {
+    "id": 5,
+    "slug": "pirogalol-metodo-monier-williams-acido-sulfurico-nitrico",
+    "titulo": "Método Monier-Williams Optimizado: Determinación de Metabisulfito y Sulfitos en Alimentos",
+    "resumen": "El método de Monier-Williams (normalizado bajo la norma AOAC 990.28) es el estándar de referencia analítico más utilizado para cuantificar sulfitos libres y combinados (expresados como metabisulfito de sodio o dióxido de azufre, SO2) en matrices complejas como alimentos, bebidas, mariscos y productos agroindustriales.",
+    "fecha": "2026-08-03",
+    "categoria": "Reactivos",
+    "imagen": "img/blog/articulo5.jpg",
+    "lectura": "5 min",
+    "metaDescripcion": "Aprende cómo funciona el Método Monier-Williams (AOAC 990.28) para determinar metabisulfito y sulfitos en alimentos, sus reactivos y fundamento químico.",
+    "keywords": "pirogalol, acido sulfurico, acido nitrico, metodo, monier, williams, metabisulfito, reactivos, Ecuador",
     "contenido": [
       {
         "tipo": "parrafo",
@@ -770,7 +841,7 @@
       {
         "tipo": "parrafo",
         "texto": "Sin embargo, debido a que el SO2 residual puede desencadenar reacciones adversas graves en individuos asmáticos o hipersensibles, los organismos reguladores internacionales han establecido estrictos límites máximos permisibles (LMP) y la obligatoriedad de su declaración en la etiqueta:"
-      },      
+      },
       {
         "tipo": "lista",
         "items": [
@@ -780,7 +851,7 @@
         ]
       },
       {
-      "tipo": "titulo",
+        "tipo": "titulo",
         "texto": "2. Preparación Detallada de Reactivos y Estandarización"
       },
       {
@@ -788,7 +859,7 @@
         "texto": "Para garantizar que el ensayo analítico carezca de interferencias que puedan derivar en falsos positivos o desviaciones, se requiere la preparación cuidadosa de las siguientes soluciones:"
       },
       {
-      "tipo": "titulo",
+        "tipo": "titulo",
         "texto": "A. Reactivo de Pirogalol Alcalino (Trampa de Purificación de Nitrógeno)"
       },
       {
@@ -799,7 +870,7 @@
         ]
       },
       {
-      "tipo": "titulo",
+        "tipo": "titulo",
         "texto": "B. Ácido Clorhídrico (HCl) 4N"
       },
       {
@@ -810,7 +881,7 @@
         ]
       },
       {
-      "tipo": "titulo",
+        "tipo": "titulo",
         "texto": "C. Solución Neutralizada de Peróxido de Hidrógeno (H2O2) al 3%"
       },
       {
@@ -821,7 +892,7 @@
         ]
       },
       {
-      "tipo": "titulo",
+        "tipo": "titulo",
         "texto": "D. Solución Titrante de Hidróxido de Sodio (NaOH) 0.01N"
       },
       {
@@ -831,7 +902,7 @@
         ]
       },
       {
-      "tipo": "titulo",
+        "tipo": "titulo",
         "texto": "3. Protocolo Paso a Paso en el Laboratorio"
       },
       {
@@ -846,7 +917,7 @@
         ]
       },
       {
-      "tipo": "titulo",
+        "tipo": "titulo",
         "texto": "4. Comparativa Técnicas Analíticas"
       },
       {
@@ -858,7 +929,7 @@
         ]
       },
       {
-      "tipo": "titulo",
+        "tipo": "titulo",
         "texto": "Conclusiones:"
       },
       {
@@ -874,19 +945,37 @@
         "tipo": "parrafo",
         "texto": "¿Busca renovar el inventario de su laboratorio? Revise nuestro <a href='productos.html'>catálogo de productos</a>, equipe su laboratorio con tecnología de vanguardia en Ecuador."
       }
+    ],
+    "faq": [
+      {
+        "pregunta": "¿Qué determina el método Monier-Williams?",
+        "respuesta": "Determina el contenido de sulfitos libres y combinados en alimentos y bebidas, expresado como dióxido de azufre (SO2). Es el método oficial de referencia AOAC 990.28."
+      },
+      {
+        "pregunta": "¿Por qué se usa nitrógeno y pirogalol alcalino en el método?",
+        "respuesta": "El nitrógeno arrastra el SO2 liberado hacia la trampa de peróxido de hidrógeno. El pirogalol alcalino elimina el oxígeno residual del gas, evitando la oxidación prematura del SO2 y la obtención de resultados falsamente bajos."
+      },
+      {
+        "pregunta": "¿A partir de qué concentración de sulfitos se debe declarar en la etiqueta?",
+        "respuesta": "Según la FDA, la declaración es obligatoria cuando los sulfitos totales son iguales o superiores a 10 mg/kg (ppm) expresados como SO2."
+      },
+      {
+        "pregunta": "¿Cuánto tiempo toma un análisis por Monier-Williams?",
+        "respuesta": "Aproximadamente dos horas por muestra, ya que incluye la desaireación previa y una destilación de unos 100 minutos antes de la titulación."
+      }
     ]
   },
- {
-  "id": 6,
-  "slug": "cabina, extractora, gases, acidos, alcalinos, biobase",
-  "titulo": "CABINA EXTRACTORA DE GASES ÁCIDOS Y ALCALINOS BIOBASE FH1200P",
-  "resumen": "Cabina extractora de gases BIOBASE FH1200(P), diseñada para ayudar a evacuar vapores, gases y olores generados durante procesos de laboratorio. Fabricada en PP resistente a ácidos, álcalis y corrosión, cuenta con ventana frontal de vidrio templado, soplador centrífugo incorporado, velocidad ajustable, iluminación LED, ducto de extracción y mesa de trabajo resistente a químicos",
-  "fecha": "2026-08-12",
-  "categoria": "Equipos",
-  "imagen": "img/blog/articulo6.jpg",
-  "lectura": "5 min",
-  "metaDescripcion": "Recomendada para laboratorios químicos, control de calidad, universidades, industrias, áreas de análisis y procesos donde se requiera extracción de vapores, olores o gases generados por sustancias químicas compatibles con el material del equipo.",
-  "keywords": "equipos, Biobase, cabina, extractora, gases, alcalinos, Guayaquil, Labsupply, Ecuador",
+  {
+    "id": 6,
+    "slug": "cabina, extractora, gases, acidos, alcalinos, biobase",
+    "titulo": "CABINA EXTRACTORA DE GASES ÁCIDOS Y ALCALINOS BIOBASE FH1200P",
+    "resumen": "Cabina extractora de gases BIOBASE FH1200(P), diseñada para ayudar a evacuar vapores, gases y olores generados durante procesos de laboratorio. Fabricada en PP resistente a ácidos, álcalis y corrosión, cuenta con ventana frontal de vidrio templado, soplador centrífugo incorporado, velocidad ajustable, iluminación LED, ducto de extracción y mesa de trabajo resistente a químicos",
+    "fecha": "2026-08-12",
+    "categoria": "Equipos",
+    "imagen": "img/blog/articulo6.jpg",
+    "lectura": "5 min",
+    "metaDescripcion": "Recomendada para laboratorios químicos, control de calidad, universidades, industrias, áreas de análisis y procesos donde se requiera extracción de vapores, olores o gases generados por sustancias químicas compatibles con el material del equipo.",
+    "keywords": "equipos, Biobase, cabina, extractora, gases, alcalinos, Guayaquil, Labsupply, Ecuador",
     "contenido": [
       {
         "tipo": "titulo",
@@ -955,9 +1044,9 @@
       {
         "tipo": "parrafo",
         "texto": "El cuerpo principal está fabricado en polipropileno (PP) blanco porcelana de 8 mm. Este material ofrece una resistencia superior frente a ácidos fuertes, bases y compuestos corrosivos, superando las limitaciones del metal expuesto al ataque químico prolongado."
-      },      
+      },
       {
-      "tipo": "titulo",
+        "tipo": "titulo",
         "texto": "2. Superficie de Trabajo Robusta"
       },
       {
@@ -965,7 +1054,7 @@
         "texto": "Cuenta con una mesa de trabajo en resina fenólica resistente a sustancias químicas, ideal para el manejo constante de reactivos. Además, dispone de opciones de personalización con encimeras en PP, resina epóxica o cerámica según las necesidades analíticas específicas."
       },
       {
-      "tipo": "titulo",
+        "tipo": "titulo",
         "texto": "3. Sistema de Extracción Eficiente e Integrado"
       },
       {
@@ -973,7 +1062,7 @@
         "texto": "Incorpora un soplador centrífugo de PP con velocidad ajustable y un ducto de extracción de 4,3 metros de longitud (Ø250 mm). Esto garantiza un flujo laminar frontal constante de 0,3 - 0,8 m/s, manteniendo los contaminantes alejados de la zona de respiración del operador."
       },
       {
-      "tipo": "titulo",
+        "tipo": "titulo",
         "texto": "4. Control y Comodidad Operativa"
       },
       {
@@ -985,7 +1074,7 @@
         ]
       },
       {
-      "tipo": "titulo",
+        "tipo": "titulo",
         "texto": "Aplicaciones y Usos Recomendados"
       },
       {
@@ -1000,7 +1089,7 @@
         ]
       },
       {
-      "tipo": "titulo",
+        "tipo": "titulo",
         "texto": "Equipamiento y Accesorios Incluidos"
       },
       {
@@ -1019,7 +1108,7 @@
         ]
       },
       {
-      "tipo": "titulo",
+        "tipo": "titulo",
         "texto": "Aplicaciones Frecuentes"
       },
       {
@@ -1035,7 +1124,7 @@
         ]
       },
       {
-      "tipo": "titulo",
+        "tipo": "titulo",
         "texto": "¿Para qué NO sirve?"
       },
       {
@@ -1049,19 +1138,37 @@
         "tipo": "parrafo",
         "texto": "¿Busca renovar el inventario de su laboratorio? Revise nuestro <a href='productos.html'>catálogo de productos</a>, equipe su laboratorio con tecnología de vanguardia en Ecuador."
       }
+    ],
+    "faq": [
+      {
+        "pregunta": "¿La cabina BIOBASE FH1200P sirve para trabajar con microorganismos?",
+        "respuesta": "No. Es una cabina extractora de gases que protege al operador y al ambiente de vapores químicos, pero no ofrece contención biológica ni un ambiente estéril. Para agentes infecciosos se requiere una cabina de seguridad biológica."
+      },
+      {
+        "pregunta": "¿Qué velocidad de aire ofrece la cabina FH1200P?",
+        "respuesta": "La velocidad de aire es ajustable entre 0,3 y 0,8 m/s mediante su soplador centrífugo de PP."
+      },
+      {
+        "pregunta": "¿Qué se necesita para instalar la cabina FH1200P?",
+        "respuesta": "Una alimentación eléctrica de 220 V, 50/60 Hz (consumo de 400 W) y una salida hacia el exterior para el ducto de extracción de 4,3 m incluido."
+      },
+      {
+        "pregunta": "¿Con qué sustancias se puede usar la cabina FH1200P?",
+        "respuesta": "Con ácidos, álcalis y sustancias corrosivas o volátiles compatibles con el polipropileno (PP) y la resina fenólica de la mesa de trabajo, dentro de los parámetros indicados por el fabricante."
+      }
     ]
   },
- {
-  "id": 7,
-  "slug": "autoclave, laboratorio, horizontal, 24 litros, biobase",
-  "titulo": "AUTOCLAVES EN LABORATORIO",
-  "resumen": "El autoclave horizontal semi-automático modelo BKM-Z24N, es un equipo de esterilización de 24 litros bajo el estándar europeo Clase N. Ofrece funciones de vacío térmico y secado, diseño optimizado para clínicas dentales con capacidad para 12 piezas de mano a la vez, control digital por microprocesador y detección automática de fallas.",
-  "fecha": "2026-08-17",
-  "categoria": "Equipos",
-  "imagen": "img/blog/articulo7.jpg",
-  "lectura": "5 min",
-  "metaDescripcion": "El autoclave horizontal semi-automático modelo BKM-Z24N, está diseñado para ofrecer rendimiento continuo, combina simplicidad de uso con rigurosos estándares de bioseguridad.",
-  "keywords": "equipos, Biobase, autoclave, laboratorio, horizontal, 24 litros, Guayaquil, Labsupply, Ecuador",
+  {
+    "id": 7,
+    "slug": "autoclave, laboratorio, horizontal, 24 litros, biobase",
+    "titulo": "AUTOCLAVES EN LABORATORIO",
+    "resumen": "El autoclave horizontal semi-automático modelo BKM-Z24N, es un equipo de esterilización de 24 litros bajo el estándar europeo Clase N. Ofrece funciones de vacío térmico y secado, diseño optimizado para clínicas dentales con capacidad para 12 piezas de mano a la vez, control digital por microprocesador y detección automática de fallas.",
+    "fecha": "2026-08-17",
+    "categoria": "Equipos",
+    "imagen": "img/blog/articulo7.jpg",
+    "lectura": "5 min",
+    "metaDescripcion": "El autoclave horizontal semi-automático modelo BKM-Z24N, está diseñado para ofrecer rendimiento continuo, combina simplicidad de uso con rigurosos estándares de bioseguridad.",
+    "keywords": "equipos, Biobase, autoclave, laboratorio, horizontal, 24 litros, Guayaquil, Labsupply, Ecuador",
     "contenido": [
       {
         "tipo": "titulo",
@@ -1128,7 +1235,7 @@
       {
         "tipo": "parrafo",
         "texto": "En el ámbito científico, clínico e industrial, la esterilización por vapor húmedo mediante autoclaves en laboratorio representa la primera línea de defensa frente a la contaminación biológica. Garantizar la destrucción total de microorganismos no solo asegura la validez de los experimentos y ensayos microbiológicos, sino que también protege la integridad del personal y el entorno."
-      }, 
+      },
       {
         "tipo": "titulo",
         "texto": "1. Principio de Funcionamiento del Autoclave."
@@ -1144,19 +1251,19 @@
           "<strong>Presión y Punto de Ebullición : </strong>Al aumentar la presión interna de la cámara (comúnmente a 1.05 kg/cm2 o 15psi por encima de la presión atmosférica), se logra elevar la temperatura del vapor saturado hasta los 121°C o 134°C",
           "<strong>Eficacia Contra Esporas : </strong>Es uno de los pocos métodos capaces de destruir esporas bacterianas altamente resistentes como Bacillus stearothermophilus, utilizadas frecuentemente como controles biológicos de calidad."
         ]
-      },  
+      },
       {
         "tipo": "titulo",
         "texto": "2. Análisis Detallado: Autoclave Horizontal Semi-Automático BIOBASE BKM-Z24N (24 Litros)."
-      },   
+      },
       {
         "tipo": "parrafo",
         "texto": "Para laboratorios que requieren optimizar la esterilización de carga diaria con una excelente relación costo-beneficio, el modelo BKM-Z24N de BIOBASE se posiciona como una herramienta clave."
-      }, 
+      },
       {
         "tipo": "parrafo",
         "texto": "Especificaciones Técnicas y Operativas:"
-      }, 
+      },
       {
         "tipo": "lista",
         "items": [
@@ -1176,7 +1283,7 @@
       {
         "tipo": "parrafo",
         "texto": "Para asegurar ciclos efectivos y extender la vida útil del equipo:"
-      }, 
+      },
       {
         "tipo": "lista",
         "items": [
@@ -1184,32 +1291,50 @@
           "<strong>Acomodo de la Carga : </strong>No sobrecargar las bandejas. Dejar espacio entre los elementos para permitir la libre circulación del vapor saturado.",
           "<strong>Mantenimiento Preventivo : </strong>Realizar limpiezas periódicas de los sellos de goma de la puerta y ejecutar pruebas con indicadores químicos (cintas de vire) e indicadores biológicos para validar la efectividad de los ciclos."
         ]
-      }, 
+      },
       {
         "tipo": "titulo",
         "texto": "Conclusión:"
-      }, 
+      },
       {
         "tipo": "parrafo",
         "texto": "El uso adecuado de los autoclaves en el laboratorio es la columna vertebral de cualquier protocolo de bioseguridad. Incorporar equipos confiables y eficientes como el BIOBASE BKM-Z24N de 24 litros asegura un control microbiológico riguroso, prolonga la vida útil del instrumental y protege al personal en cada jornada de trabajo."
-      },    
+      },
       {
         "tipo": "parrafo",
         "texto": "¿Busca renovar el inventario de su laboratorio? Revise nuestro <a href='productos.html'>catálogo de productos</a>, equipe su laboratorio con tecnología de vanguardia en Ecuador."
       }
+    ],
+    "faq": [
+      {
+        "pregunta": "¿A qué temperaturas esteriliza el autoclave BIOBASE BKM-Z24N?",
+        "respuesta": "Cuenta con ciclos a 121 °C, indicado para materiales sensibles, plásticos autoclavables y cristalería, y a 134 °C, un ciclo rápido para instrumental de acero inoxidable y materiales sólidos."
+      },
+      {
+        "pregunta": "¿Qué significa que un autoclave sea Clase N?",
+        "respuesta": "Según la norma europea EN 13060, un autoclave Clase N está diseñado para esterilizar instrumental sólido y sin envolver. No es adecuado para cargas porosas, huecas o empaquetadas."
+      },
+      {
+        "pregunta": "¿Qué tipo de agua se debe usar en el autoclave?",
+        "respuesta": "Exclusivamente agua destilada o desmineralizada, para evitar incrustaciones de cal en la resistencia y en las paredes de la cámara."
+      },
+      {
+        "pregunta": "¿Cómo se verifica que un ciclo de esterilización fue efectivo?",
+        "respuesta": "Con indicadores químicos (cintas de viraje) en cada ciclo y con indicadores biológicos de esporas de Geobacillus stearothermophilus de forma periódica."
+      }
     ]
   },
- {
-  "id": 8,
-  "slug": "acido, nitrico, laboratorio, guia, uso, seguridad",
-  "titulo": "ÁCIDO NÍTRICO, GUIA DE USO EN LOS LABORATORIOS.",
-  "resumen": "El ácido nítrico (HNO3) es uno de los reactivos inorgánicos más utilizados en laboratorios analíticos, de docencia e investigación industrial. Su carácter de ácido fuerte y su elevado poder oxidante lo convierten en un insumo clave para la digestión de muestras y la síntesis química.",
-  "fecha": "2026-08-25",
-  "categoria": "Reactivos",
-  "imagen": "img/blog/articulo8.jpg",
-  "lectura": "6 min",
-  "metaDescripcion": "El uso de HNO3 concentrado genera vapores altamente irritantes y tóxicos (NOx). La manipulación sin el equipo adecuado representa riesgos severos de quemaduras químicas y daños respiratorios.",
-  "keywords": "acido, nitrico, laboratorio, guia, uso, Guayaquil, Labsupply, Ecuador",
+  {
+    "id": 8,
+    "slug": "acido, nitrico, laboratorio, guia, uso, seguridad",
+    "titulo": "ÁCIDO NÍTRICO, GUIA DE USO EN LOS LABORATORIOS.",
+    "resumen": "El ácido nítrico (HNO3) es uno de los reactivos inorgánicos más utilizados en laboratorios analíticos, de docencia e investigación industrial. Su carácter de ácido fuerte y su elevado poder oxidante lo convierten en un insumo clave para la digestión de muestras y la síntesis química.",
+    "fecha": "2026-08-25",
+    "categoria": "Reactivos",
+    "imagen": "img/blog/articulo8.jpg",
+    "lectura": "6 min",
+    "metaDescripcion": "El uso de HNO3 concentrado genera vapores altamente irritantes y tóxicos (NOx). La manipulación sin el equipo adecuado representa riesgos severos de quemaduras químicas y daños respiratorios.",
+    "keywords": "acido, nitrico, laboratorio, guia, uso, Guayaquil, Labsupply, Ecuador",
     "contenido": [
       {
         "tipo": "titulo",
@@ -1300,15 +1425,15 @@
           "<strong>Acción Ácida : </strong>En solución acuosa se disocia completamente liberando protones.",
           "<strong>Acción Oxidante : </strong>Al reaccionar con metales no libera simplemente hidrógeno gaseoso (H2), sino que oxida el metal liberando óxidos de nitrógeno (NOx). La reacción con cobre ilustra este comportamiento."
         ]
-      },  
+      },
       {
         "tipo": "titulo",
         "texto": "2. Tabla de Compatibilidad de Materiales."
-      },   
+      },
       {
         "tipo": "parrafo",
         "texto": "Antes de trasvasar o almacenar ácido nítrico, es fundamental seleccionar el material adecuado para evitar la degradación del contenedor o la contaminación del reactivo."
-      }, 
+      },
       {
         "tipo": "lista",
         "items": [
@@ -1327,63 +1452,57 @@
       {
         "tipo": "parrafo",
         "texto": "El Agua Regia es una solución altamente corrosiva utilizada para disolver metales refractarios y especies nobles como el oro (Au) y el platino (Pt)."
-      }, 
+      },
       {
         "tipo": "lista",
         "items": [
           "<strong>Proporción volumétrica : </strong>1 parte de HNO3 (65%) : 3 partes de HCl (37%)",
           "<strong>Mecanismo : </strong>El HNO3 actúa como oxidante convirtiendo el metal en su catión, mientras que el HCl aporta los iones cloruro (Cl-) para formar complejos solubles estables (como el ácido tetracloroáurico, HAuCl4)."
         ]
-      }, 
-      {
-        "tipo": "titulo",
-        "texto": "4. Preguntas Frecuentes (FAQ)."
-      }, 
-      {
-        "tipo": "titulo",
-        "texto": "¿Por qué el ácido nítrico transparente se vuelve amarillo con el tiempo?."
-      }, 
-      {
-        "tipo": "parrafo",
-        "texto": "Se debe a la descomposición fotoquímica natural causada por la luz solar o el calor, liberando dióxido de nitrógeno (NO2), un gas de color pardo rojizo que permanece disuelto en el líquido"
-      },  
-      {
-        "tipo": "titulo",
-        "texto": "¿Qué hacer en caso de contacto accidental con la piel?"
-      }, 
-      {
-        "tipo": "lista",
-        "items": [
-          "Lavar de inmediato con abundante agua corriente durante al menos 15 minutos.",
-          "Quitar la ropa contaminada mientras se enjuaga.",
-          "El ácido nítrico produce una mancha amarilla característica en la piel dueña de la reacción xantoproteica (denaturación de proteínas con anillos aromáticos). No intente frotar la zona; busque atención médica si hay quemadura o irritación persistente."
-        ]
-      }, 
+      },
       {
         "tipo": "titulo",
         "texto": "Conclusión: El Rigor como Clave en el Manejo de Reactivos Críticos."
-      }, 
+      },
       {
         "tipo": "parrafo",
         "texto": "SEl ácido nítrico es una herramienta indispensable en la química moderna. Desde la preparación de muestras analíticas de alta precisión hasta la limpieza técnica de material volumétrico, su versatilidad es incuestionable. Sin embargo, su elevado poder oxidante y corrosivo exige un estándar de seguridad implacable."
-      },    
+      },
       {
         "tipo": "parrafo",
         "texto": "¿Busca renovar el inventario de su laboratorio? Revise nuestro <a href='productos.html'>catálogo de productos</a>, equipe su laboratorio con tecnología de vanguardia en Ecuador."
       }
+    ],
+    "faq": [
+      {
+        "pregunta": "¿Por qué el ácido nítrico transparente se vuelve amarillo con el tiempo?",
+        "respuesta": "Se debe a la descomposición fotoquímica causada por la luz o el calor, que libera dióxido de nitrógeno (NO2), un gas de color pardo rojizo que permanece disuelto en el líquido."
+      },
+      {
+        "pregunta": "¿Qué hacer en caso de contacto accidental del ácido nítrico con la piel?",
+        "respuesta": "Lavar de inmediato con abundante agua corriente durante al menos 15 minutos y quitar la ropa contaminada mientras se enjuaga. La mancha amarilla que aparece se debe a la reacción xantoproteica. No frote la zona y busque atención médica si hay quemadura o irritación persistente."
+      },
+      {
+        "pregunta": "¿Qué guantes se deben usar con ácido nítrico concentrado?",
+        "respuesta": "Guantes de nitrilo grueso o de neopreno. Se deben evitar los guantes de látex delgados, ya que el ácido concentrado los degrada rápidamente."
+      },
+      {
+        "pregunta": "¿Cómo se prepara el agua regia?",
+        "respuesta": "Mezclando 1 parte de ácido nítrico (65%) con 3 partes de ácido clorhídrico (37%), siempre dentro de una campana de extracción. Se usa para disolver metales nobles como el oro y el platino."
+      }
     ]
   },
   {
-  "id": 9,
-  "slug": "microbiiologia, alimentos, insumos, medios de cultivo",
-  "titulo": "IMPORTANCIA DE LA MICROBIOLOGÍA EN EL LABORATORIO",
-  "resumen": "En la industria alimentaria actual, la seguridad de los productos no es una opción; es un requisito legal y de salud pública. Detrás de cada bebida embotellada, lácteo o alimento procesado que llega al consumidor, existe un riguroso trabajo de control de calidad. Aquí es donde la microbiología de alimentos y bebidas se convierte en la línea defensiva principal para prevenir brotes de enfermedades transmitidas por alimentos (ETAs), garantizar la vida útil del producto y proteger la reputación de las marcas.",
-  "fecha": "2026-08-25",
-  "categoria": "Equipos",
-  "imagen": "img/blog/articulo9.jpg",
-  "lectura": "6 min",
-  "metaDescripcion": "La microbiología de alimentos y bebidas se convierte en la línea defensiva principal para prevenir brotes de enfermedades transmitidas por alimentos (ETAs), garantizar la vida útil del producto y proteger la reputación de las marcas.",
-  "keywords": "microbiologia, alimentos, insumos, medios de cultivo, laboratorios, Guayaquil, Labsupply, Ecuador",
+    "id": 9,
+    "slug": "microbiiologia, alimentos, insumos, medios de cultivo",
+    "titulo": "IMPORTANCIA DE LA MICROBIOLOGÍA EN EL LABORATORIO",
+    "resumen": "En la industria alimentaria actual, la seguridad de los productos no es una opción; es un requisito legal y de salud pública. Detrás de cada bebida embotellada, lácteo o alimento procesado que llega al consumidor, existe un riguroso trabajo de control de calidad. Aquí es donde la microbiología de alimentos y bebidas se convierte en la línea defensiva principal para prevenir brotes de enfermedades transmitidas por alimentos (ETAs), garantizar la vida útil del producto y proteger la reputación de las marcas.",
+    "fecha": "2026-08-25",
+    "categoria": "Equipos",
+    "imagen": "img/blog/articulo9.jpg",
+    "lectura": "6 min",
+    "metaDescripcion": "La microbiología de alimentos y bebidas se convierte en la línea defensiva principal para prevenir brotes de enfermedades transmitidas por alimentos (ETAs), garantizar la vida útil del producto y proteger la reputación de las marcas.",
+    "keywords": "microbiologia, alimentos, insumos, medios de cultivo, laboratorios, Guayaquil, Labsupply, Ecuador",
     "contenido": [
       {
         "tipo": "titulo",
@@ -1492,11 +1611,11 @@
           "<strong>Amplio portafolio : </strong>Cuentan con soluciones para recuento total, detección de enterobacterias, hongos y levaduras.",
           "<strong>Medios cromogénicos y selectivos : </strong>EPermiten una identificación visual rápida y diferenciada de colonias específicas, reduciendo significativamente los tiempos de lectura y disminuyendo falsos positivos."
         ]
-      }, 
+      },
       {
         "tipo": "titulo",
         "texto": "Los medios de cultivo más usados en alimentos:"
-      }, 
+      },
       {
         "tipo": "lista",
         "items": [
@@ -1509,7 +1628,7 @@
       {
         "tipo": "titulo",
         "texto": "3. Equipos de Laboratorio: Incubación de Precisión - Memmert"
-      }, 
+      },
       {
         "tipo": "parrafo",
         "texto": "Una vez sembrada la muestra en el medio de cultivo, la incubación exige parámetros térmicos estrictos y continuos. Normas como ISO 6579 o FDA-BAM requieren tolerancias de temperatura muy estrechas (por ejemplo, ±0.5 °C); una variación puede alterar el crecimiento bacteriano e invalidar una prueba."
@@ -1517,7 +1636,7 @@
       {
         "tipo": "parrafo",
         "texto": "Aquí es donde las incubadoras de la marca Memmert marcan la diferencia en el laboratorio:"
-      }, 
+      },
       {
         "tipo": "lista",
         "items": [
@@ -1530,7 +1649,7 @@
       {
         "tipo": "titulo",
         "texto": "Conclusión"
-      }, 
+      },
       {
         "tipo": "parrafo",
         "texto": "La microbiología de alimentos y bebidas no es solo una rutina de laboratorio; es un compromiso con la calidad, el cumplimiento normativo (ISO/FDA) y la salud del consumidor. Equipar un laboratorio con incubadoras Memmert garantiza las condiciones ambientales óptimas, repetibles y trazables requeridas por la normativa, mientras que la utilización de medios de cultivo Titan asegura la detección exacta y oportuna de microorganismos. La sinergia entre metodologías normadas y la tecnología de marcas líderes es la clave de la inocuidad en la industria alimentaria."
@@ -1539,19 +1658,37 @@
         "tipo": "parrafo",
         "texto": "¿Busca renovar el inventario de su laboratorio? Revise nuestro <a href='productos.html'>catálogo de productos</a>, equipe su laboratorio con tecnología de vanguardia en Ecuador."
       }
+    ],
+    "faq": [
+      {
+        "pregunta": "¿Qué normas rigen el análisis microbiológico de alimentos?",
+        "respuesta": "Las referencias más usadas son las normas ISO, como la ISO 4833-1 para aerobios mesófilos y la ISO 6579-1 para Salmonella, y el Manual de Análisis Bacteriológico de la FDA (FDA-BAM), obligatorio para exportar a Estados Unidos."
+      },
+      {
+        "pregunta": "¿Por qué es tan importante la precisión de temperatura en las incubadoras?",
+        "respuesta": "Porque las normas exigen tolerancias muy estrechas, por ejemplo de ±0,5 °C. Una variación mayor puede alterar el crecimiento bacteriano e invalidar el ensayo."
+      },
+      {
+        "pregunta": "¿Qué ventaja tienen los medios de cultivo cromogénicos?",
+        "respuesta": "Permiten identificar visualmente colonias específicas por su color, lo que reduce los tiempos de lectura y disminuye los falsos positivos."
+      },
+      {
+        "pregunta": "¿Cuáles son los medios de cultivo más usados en alimentos?",
+        "respuesta": "Agar para recuento de aerobios mesófilos, agar para E. coli y coliformes, agar para hongos y levaduras, y agares específicos para la detección de Salmonella."
+      }
     ]
   },
-{
-  "id": 10,
-  "slug": "genetica, termociclador, laboratorio, analisis, molecular, biotecnologia",
-  "titulo": "El Termociclador de Gradiente TC1000-G-PRO marca: DLAB en el Laboratorio Moderno.",
-  "resumen": "La reacción en cadena de la polimerasa (PCR) constituye uno de los pilares fundamentales en la biotecnología contemporánea, la investigación biomédica y el diagnóstico clínico. La precisión, reproducibilidad y eficiencia de los ensayos PCR dependen sustancialmente del rendimiento térmico del equipo empleado. En este contexto, el Termociclador TC1000-G-PRO de DLAB se consolida como una solución analítica de alto desempeño diseñada para responder a las exigencias térmicas de los laboratorios modernos.",
-  "fecha": "2026-08-25",
-  "categoria": "Equipos",
-  "imagen": "img/blog/articulo10.jpg",
-  "lectura": "5 min",
-  "metaDescripcion": "El Termociclador TC1000-G-PRO de Dlab se consolida como una solución analítica de alto desempeño diseñada para responder a las exigencias térmicas de los laboratorios modernos.",
-  "keywords": "genetica, termociclador, analisis, molecular, biotecnologia, laboratorios, Guayaquil, Labsupply, Ecuador",
+  {
+    "id": 10,
+    "slug": "genetica, termociclador, laboratorio, analisis, molecular, biotecnologia",
+    "titulo": "El Termociclador de Gradiente TC1000-G-PRO marca: DLAB en el Laboratorio Moderno.",
+    "resumen": "La reacción en cadena de la polimerasa (PCR) constituye uno de los pilares fundamentales en la biotecnología contemporánea, la investigación biomédica y el diagnóstico clínico. La precisión, reproducibilidad y eficiencia de los ensayos PCR dependen sustancialmente del rendimiento térmico del equipo empleado. En este contexto, el Termociclador TC1000-G-PRO de DLAB se consolida como una solución analítica de alto desempeño diseñada para responder a las exigencias térmicas de los laboratorios modernos.",
+    "fecha": "2026-08-25",
+    "categoria": "Equipos",
+    "imagen": "img/blog/articulo10.jpg",
+    "lectura": "5 min",
+    "metaDescripcion": "El Termociclador TC1000-G-PRO de Dlab se consolida como una solución analítica de alto desempeño diseñada para responder a las exigencias térmicas de los laboratorios modernos.",
+    "keywords": "genetica, termociclador, analisis, molecular, biotecnologia, laboratorios, Guayaquil, Labsupply, Ecuador",
     "contenido": [
       {
         "tipo": "titulo",
@@ -1702,19 +1839,37 @@
         "tipo": "parrafo",
         "texto": "¿Busca renovar el inventario de su laboratorio? Revise nuestro <a href='productos.html'>catálogo de productos</a>, equipe su laboratorio con tecnología de vanguardia en Ecuador."
       }
+    ],
+    "faq": [
+      {
+        "pregunta": "¿Para qué sirve la función de gradiente en un termociclador?",
+        "respuesta": "Permite programar distintas temperaturas a lo largo del bloque en una misma corrida, lo que facilita encontrar la temperatura óptima de alineamiento de los cebadores sin repetir ensayos."
+      },
+      {
+        "pregunta": "¿Cuál es el rango de gradiente del termociclador DLAB TC1000-G-PRO?",
+        "respuesta": "El rango de gradiente es de 1 °C a 30 °C a lo largo del bloque de 96 pozos, con una precisión de ±0,2 °C a 55 °C."
+      },
+      {
+        "pregunta": "¿Qué hacer si la PCR no muestra bandas?",
+        "respuesta": "Se recomienda realizar una corrida de gradiente para probar temperaturas de alineamiento más bajas en intervalos de 1-2 °C y verificar que la tapa calentada esté a la temperatura adecuada para evitar la evaporación."
+      },
+      {
+        "pregunta": "¿Cada cuánto se debe calibrar el termociclador?",
+        "respuesta": "Se aconseja una validación de temperatura anual con sondas calibradas para comprobar que el error se mantenga por debajo de ±0,2 °C."
+      }
     ]
   },
-{
-  "id": 11,
-  "slug": "electroforesis, camara, laboratorio, horizontal, biologia, molecular, investigacion",
-  "titulo": "Cámara electroforesis horizontal DL-SUB02 marca: Dlab y sus funciones",
-  "resumen": "En el campo de la biología molecular y el diagnóstico clínico, la precisión y la versatilidad de los equipos son factores determinantes para el éxito de cualquier investigación. Entre las técnicas más utilizadas se encuentra la electroforesis en gel de agarosa, un método estándar para separar, identificar y analizar ácidos nucleicos (ADN y ARN).",
-  "fecha": "2026-09-14",
-  "categoria": "Equipos",
-  "imagen": "img/blog/articulo11.jpg",
-  "lectura": "5 min",
-  "metaDescripcion": "Para optimizar este proceso, la marca DLAB ha desarrollado la Cámara de Electroforesis Horizontal DL-SUB02, un sistema multifuncional diseñado para adaptarse a las exigencias de laboratorios modernos de investigación, docencia y análisis genético.",
-  "keywords": "electroforesis, camara, laboratorio, horizontal, biologia, molecular, investigacion, Guayaquil, Labsupply, Ecuador",
+  {
+    "id": 11,
+    "slug": "electroforesis, camara, laboratorio, horizontal, biologia, molecular, investigacion",
+    "titulo": "Cámara electroforesis horizontal DL-SUB02 marca: Dlab y sus funciones",
+    "resumen": "En el campo de la biología molecular y el diagnóstico clínico, la precisión y la versatilidad de los equipos son factores determinantes para el éxito de cualquier investigación. Entre las técnicas más utilizadas se encuentra la electroforesis en gel de agarosa, un método estándar para separar, identificar y analizar ácidos nucleicos (ADN y ARN).",
+    "fecha": "2026-09-14",
+    "categoria": "Equipos",
+    "imagen": "img/blog/articulo11.jpg",
+    "lectura": "5 min",
+    "metaDescripcion": "Para optimizar este proceso, la marca DLAB ha desarrollado la Cámara de Electroforesis Horizontal DL-SUB02, un sistema multifuncional diseñado para adaptarse a las exigencias de laboratorios modernos de investigación, docencia y análisis genético.",
+    "keywords": "electroforesis, camara, laboratorio, horizontal, biologia, molecular, investigacion, Guayaquil, Labsupply, Ecuador",
     "contenido": [
       {
         "tipo": "titulo",
@@ -1876,19 +2031,37 @@
         "tipo": "parrafo",
         "texto": "¿Busca renovar el inventario de su laboratorio? Revise nuestro <a href='productos.html'>catálogo de productos</a>, equipe su laboratorio con tecnología de vanguardia en Ecuador."
       }
+    ],
+    "faq": [
+      {
+        "pregunta": "¿Qué tamaños de gel admite la cámara DLAB DL-SUB02?",
+        "respuesta": "Cuatro tamaños: 120 × 120 mm, 120 × 60 mm, 60 × 120 mm y 60 × 60 mm, en una misma plataforma."
+      },
+      {
+        "pregunta": "¿Cuánto búfer necesita la cámara DL-SUB02?",
+        "respuesta": "Aproximadamente 700 mL de búfer de corrida, como TAE o TBE, hasta cubrir ligeramente el gel."
+      },
+      {
+        "pregunta": "¿Hacia qué electrodo migra el ADN en la electroforesis?",
+        "respuesta": "El ADN tiene carga negativa, por lo que migra hacia el ánodo, el electrodo positivo de color rojo. Por eso se recuerda la regla «run to red»."
+      },
+      {
+        "pregunta": "¿Cómo se limpia la cámara de electroforesis?",
+        "respuesta": "Se enjuagan la cubeta, las bandejas y los peines con agua destilada o desionizada después de cada uso, sin esponjas metálicas ni detergentes agresivos, y cuidando de no doblar los electrodos de platino."
+      }
     ]
   },
-{
-  "id": 12,
-  "slug": "mufla, calcinacion, laboratorio, investigacion, BIOBASE",
-  "titulo": "MUFLA DE CALCINACIÓN EN LABORATORIO",
-  "resumen": "El horno de mufla es un dispositivo de calentamiento de laboratorio de alta temperatura diseñado para tratamientos térmicos precisos, pruebas de materiales, incineración y procesos de calcinación. Proporciona un entorno controlado para calentar materiales a temperaturas extremas, garantizando una distribución uniforme de la temperatura",
-  "fecha": "2026-09-21",
-  "categoria": "Equipos",
-  "imagen": "img/blog/articulo12.jpg",
-  "lectura": "5 min",
-  "metaDescripcion": "El horno de mufla es un dispositivo de calentamiento de laboratorio de alta temperatura diseñado para tratamientos térmicos precisos, pruebas de materiales, incineración y procesos de calcinación. Proporciona un entorno controlado para calentar materiales a temperaturas extremas, garantizando una distribución uniforme de la temperatura",
-  "keywords": "mufla, calcinacion, laboratorio, investigacion, BIOBASE, investigacion, Guayaquil, Labsupply, Ecuador",
+  {
+    "id": 12,
+    "slug": "mufla, calcinacion, laboratorio, investigacion, BIOBASE",
+    "titulo": "MUFLA DE CALCINACIÓN EN LABORATORIO",
+    "resumen": "El horno de mufla es un dispositivo de calentamiento de laboratorio de alta temperatura diseñado para tratamientos térmicos precisos, pruebas de materiales, incineración y procesos de calcinación. Proporciona un entorno controlado para calentar materiales a temperaturas extremas, garantizando una distribución uniforme de la temperatura",
+    "fecha": "2026-09-21",
+    "categoria": "Equipos",
+    "imagen": "img/blog/articulo12.jpg",
+    "lectura": "5 min",
+    "metaDescripcion": "El horno de mufla es un dispositivo de calentamiento de laboratorio de alta temperatura diseñado para tratamientos térmicos precisos, pruebas de materiales, incineración y procesos de calcinación. Proporciona un entorno controlado para calentar materiales a temperaturas extremas, garantizando una distribución uniforme de la temperatura",
+    "keywords": "mufla, calcinacion, laboratorio, investigacion, BIOBASE, investigacion, Guayaquil, Labsupply, Ecuador",
     "contenido": [
       {
         "tipo": "titulo",
@@ -2040,19 +2213,37 @@
         "tipo": "parrafo",
         "texto": "¿Busca renovar el inventario de su laboratorio? Revise nuestro <a href='productos.html'>catálogo de productos</a>, equipe su laboratorio con tecnología de vanguardia en Ecuador."
       }
+    ],
+    "faq": [
+      {
+        "pregunta": "¿Qué diferencia hay entre las versiones T y TP de la mufla BIOBASE MX?",
+        "respuesta": "La versión T mantiene una temperatura constante con control de un solo segmento. La versión TP permite programar curvas de calentamiento con múltiples rampas, mesetas y enfriamientos controlados."
+      },
+      {
+        "pregunta": "¿Qué precauciones se deben tomar al calcinar muestras volátiles o ácidas?",
+        "respuesta": "Usar crisoles tapados y trabajar con una campana de extracción o con el desfogue de gases de la mufla, si el modelo lo permite, para proteger al personal y evitar la oxidación prematura de los elementos calefactores."
+      },
+      {
+        "pregunta": "¿Cada cuánto se debe calibrar una mufla?",
+        "respuesta": "Se recomienda verificar el termopar y el controlador al menos una vez al año con patrones de temperatura certificados, para asegurar la trazabilidad de los ensayos."
+      },
+      {
+        "pregunta": "¿Para qué se usa una mufla de calcinación?",
+        "respuesta": "Para determinación de cenizas en alimentos, suelos y muestras orgánicas, pérdida por calcinación y análisis gravimétricos, y para tratamientos térmicos de metales y cerámicas."
+      }
     ]
   },
-{
-  "id": 13,
-  "slug": "piscinas, camaron, alta precisión, wtw, Lovibond",
-  "titulo": "Importancia del Análisis del Agua en las Piscinas de Camarón: Control de Alta Precisión con Equipos WTW y Lovibond",
-  "resumen": "El éxito en la camaronicultura moderna no solo depende de una buena alimentación o de una densidad de siembra adecuada; el pilar fundamental de la producción intensiva y semi-intensiva es la calidad del agua. Mantener los parámetros físico-químicos en rangos óptimos previene mortalidades masivas, optimiza la conversión alimenticia (FCR) y acelera el crecimiento del camarón (Litopenaeus vannamei).",
-  "fecha": "2026-10-13",
-  "categoria": "Equipos",
-  "imagen": "img/blog/articulo13.jpeg",
-  "lectura": "5 min",
-  "metaDescripcion": "Para lograr un monitoreo confiable, los productores y laboratoristas necesitan herramientas de medición de alta precisión. En este artículo detallamos los equipos indispensables de marcas líderes a nivel mundial como WTW y Lovibond.",
-  "keywords": "piscinas, camaron, alta precisión, wtw, Lovibond, Guayaquil, Labsupply, Ecuador",
+  {
+    "id": 13,
+    "slug": "piscinas, camaron, alta precisión, wtw, Lovibond",
+    "titulo": "Importancia del Análisis del Agua en las Piscinas de Camarón: Control de Alta Precisión con Equipos WTW y Lovibond",
+    "resumen": "El éxito en la camaronicultura moderna no solo depende de una buena alimentación o de una densidad de siembra adecuada; el pilar fundamental de la producción intensiva y semi-intensiva es la calidad del agua. Mantener los parámetros físico-químicos en rangos óptimos previene mortalidades masivas, optimiza la conversión alimenticia (FCR) y acelera el crecimiento del camarón (Litopenaeus vannamei).",
+    "fecha": "2026-10-13",
+    "categoria": "Equipos",
+    "imagen": "img/blog/articulo13.jpeg",
+    "lectura": "5 min",
+    "metaDescripcion": "Para lograr un monitoreo confiable, los productores y laboratoristas necesitan herramientas de medición de alta precisión. En este artículo detallamos los equipos indispensables de marcas líderes a nivel mundial como WTW y Lovibond.",
+    "keywords": "piscinas, camaron, alta precisión, wtw, Lovibond, Guayaquil, Labsupply, Ecuador",
     "contenido": [
       {
         "tipo": "titulo",
@@ -2062,7 +2253,6 @@
         "tipo": "parrafo",
         "texto": "En el manejo diario de las piscinas camaroneras, la rapidez y exactitud en las mediciones in situ marcan la diferencia entre prevenir un evento anóxico o perder la cosecha. La línea de instrumentos portátiles de WTW (Xylem) ofrece la robustez y precisión requeridas para condiciones tropicales exigentes."
       },
-
       {
         "tipo": "lista",
         "items": [
@@ -2200,19 +2390,37 @@
         "tipo": "parrafo",
         "texto": "¿Busca renovar el inventario de su laboratorio? Revise nuestro <a href='productos.html'>catálogo de productos</a>, equipe su laboratorio con tecnología de vanguardia en Ecuador."
       }
+    ],
+    "faq": [
+      {
+        "pregunta": "¿Qué parámetros del agua son críticos en las piscinas de camarón?",
+        "respuesta": "Oxígeno disuelto, pH, salinidad y conductividad en campo, y en laboratorio amoníaco, nitritos, nitratos, fosfatos, alcalinidad, dureza, hierro y cloro."
+      },
+      {
+        "pregunta": "¿Qué pendiente debe tener un electrodo de pH bien calibrado?",
+        "respuesta": "Generalmente entre el 95% y el 105%. Si la pendiente baja del 85-90%, el electrodo necesita una limpieza profunda o su reemplazo."
+      },
+      {
+        "pregunta": "¿Cómo se debe guardar el electrodo de pH al terminar la jornada?",
+        "respuesta": "En su cápsula de protección con la solución de almacenamiento recomendada, generalmente KCl 3 mol/L. Nunca en agua destilada ni en seco."
+      },
+      {
+        "pregunta": "¿Cómo se calibra el sensor de oxígeno disuelto WTW?",
+        "respuesta": "Se calibra al aire: se coloca el sensor limpio en un vaso de calibración con un poco de agua en el fondo para asegurar 100% de humedad, se selecciona la calibración al aire en el medidor y se confirma cuando la lectura se estabiliza."
+      }
     ]
   },
-{
-  "id": 14,
-  "slug": "reactivos, analisis, fisico, quimico, alta, precision, Scharlau, Fisher",
-  "titulo": "Guía Esencial: Reactivos Clave para Análisis Físico-Químicos de Alta Precisión",
-  "resumen": "El control de calidad y la investigación en los laboratorios modernos exigen estándares rigurosos. La fiabilidad de cualquier ensayo analítico depende no solo de la metodología, sino también de la calidad, pureza y trazabilidad de los reactivos químicos utilizados.",
-  "fecha": "2026-10-19",
-  "categoria": "Reactivos",
-  "imagen": "img/blog/articulo14.jpeg",
-  "lectura": "5 min",
-  "metaDescripcion": "Preparación de soluciones para análisis físico-químico.",
-  "keywords": "reactivos, analisis, fisico, quimico, alta, precision, Scharlau, Fisher, Guayaquil, Labsupply, Ecuador",
+  {
+    "id": 14,
+    "slug": "reactivos, analisis, fisico, quimico, alta, precision, Scharlau, Fisher",
+    "titulo": "Guía Esencial: Reactivos Clave para Análisis Físico-Químicos de Alta Precisión",
+    "resumen": "El control de calidad y la investigación en los laboratorios modernos exigen estándares rigurosos. La fiabilidad de cualquier ensayo analítico depende no solo de la metodología, sino también de la calidad, pureza y trazabilidad de los reactivos químicos utilizados.",
+    "fecha": "2026-10-19",
+    "categoria": "Reactivos",
+    "imagen": "img/blog/articulo14.jpeg",
+    "lectura": "5 min",
+    "metaDescripcion": "Preparación de soluciones para análisis físico-químico.",
+    "keywords": "reactivos, analisis, fisico, quimico, alta, precision, Scharlau, Fisher, Guayaquil, Labsupply, Ecuador",
     "contenido": [
       {
         "tipo": "titulo",
@@ -2222,7 +2430,6 @@
         "tipo": "parrafo",
         "texto": "Para llevar a cabo titulaciones, preparaciones de muestras, extracciones y determinaciones volumétricas, existen compuestos químicos imprescindibles que actúan como pilares del laboratorio : "
       },
-
       {
         "tipo": "lista",
         "items": [
@@ -2287,7 +2494,6 @@
           "Metales Pesados (como Pb): <= 0.00005%",
           "Aplicaciones: Preparación de soluciones valoradas, digestión de muestras, titulación volumétrica.",
           "Presentaciones: Envases de vidrio / HDPE de 1 L, 2.5 L y 5 L."
-          
         ]
       },
       {
@@ -2306,7 +2512,6 @@
           "Metales Pesados (como Pb): <= 0.00001%",
           "Aplicaciones: Análises de nitrógeno (Kjeldahl), ensayos de DQO, deshidratación y síntesis analítica.",
           "Presentaciones: Envases de vidrio recubierto de seguridad de 1 L y 2.5 L."
-          
         ]
       },
       {
@@ -2325,7 +2530,6 @@
           "Cloruros (Cl): <= 0.00005%",
           "Aplicaciones: Digestión de metales para análisis por espectroscopía (AAS, ICP-OES, ICP-MS).",
           "Presentaciones: Botellas de vidrio inactínico de 1 L y 2.5 L."
-          
         ]
       },
       {
@@ -2452,19 +2656,37 @@
         "tipo": "parrafo",
         "texto": "¿Busca renovar el inventario de su laboratorio? Revise nuestro <a href='productos.html'>catálogo de productos</a>, equipe su laboratorio con tecnología de vanguardia en Ecuador."
       }
+    ],
+    "faq": [
+      {
+        "pregunta": "¿Qué grado de pureza de reactivo se debe elegir?",
+        "respuesta": "Depende de la técnica: el grado ACS o analítico sirve para la mayoría de análisis volumétricos, el grado HPLC para cromatografía y los grados para trazas o ICP-MS para análisis de metales a nivel de ppb."
+      },
+      {
+        "pregunta": "¿Se puede almacenar ácido nítrico junto con metanol o etanol?",
+        "respuesta": "No. El ácido nítrico es un oxidante fuerte y su contacto con solventes orgánicos inflamables puede provocar reacciones violentas o incendios. Deben guardarse en armarios separados."
+      },
+      {
+        "pregunta": "¿Qué es un certificado de análisis (COA)?",
+        "respuesta": "Es el documento que entrega el fabricante para cada lote, con los resultados de pureza e impurezas medidos. Permite verificar que el reactivo cumple las especificaciones y asegura la trazabilidad."
+      },
+      {
+        "pregunta": "¿Qué información aporta el etiquetado GHS de un reactivo?",
+        "respuesta": "Identifica de forma estandarizada sus peligros mediante pictogramas, frases H de peligro y frases P de prudencia, que sirven de base para elegir el EPP y los protocolos de emergencia."
+      }
     ]
   },
-{
-  "id": 15,
-  "slug": "cajas, petri, laboratorios, vidrio, esteriles",
-  "titulo": "Uso de Cajas Petri en laboratorios y Medios de Cultivo",
-  "resumen": "La caja Petri es, sin duda, uno de los instrumentos más emblemáticos y fundamentales en cualquier laboratorio de microbiología, biología celular o control de calidad.",
-  "fecha": "2026-10-26",
-  "categoria": "Insumos",
-  "imagen": "img/blog/articulo15.jpg",
-  "lectura": "5 min",
-  "metaDescripcion": "Uso de cajas petri en laboratorios diferentes medidas",
-  "keywords": "reactivos, analisis, fisico, quimico, alta, precision, Scharlau, Fisher, Guayaquil, Labsupply, Ecuador",
+  {
+    "id": 15,
+    "slug": "cajas, petri, laboratorios, vidrio, esteriles",
+    "titulo": "Uso de Cajas Petri en laboratorios y Medios de Cultivo",
+    "resumen": "La caja Petri es, sin duda, uno de los instrumentos más emblemáticos y fundamentales en cualquier laboratorio de microbiología, biología celular o control de calidad.",
+    "fecha": "2026-10-26",
+    "categoria": "Insumos",
+    "imagen": "img/blog/articulo15.jpg",
+    "lectura": "5 min",
+    "metaDescripcion": "Uso de cajas petri en laboratorios diferentes medidas",
+    "keywords": "reactivos, analisis, fisico, quimico, alta, precision, Scharlau, Fisher, Guayaquil, Labsupply, Ecuador",
     "contenido": [
       {
         "tipo": "titulo",
@@ -2653,19 +2875,37 @@
         "tipo": "parrafo",
         "texto": "¿Busca renovar el inventario de su laboratorio? Revise nuestro <a href='productos.html'>catálogo de productos</a>, equipe su laboratorio con tecnología de vanguardia en Ecuador."
       }
+    ],
+    "faq": [
+      {
+        "pregunta": "¿Es mejor usar cajas Petri de vidrio o desechables?",
+        "respuesta": "Las de vidrio borosilicato son reutilizables y rentables a largo plazo si se cuenta con lavado y esterilización. Las desechables de poliestireno vienen estériles, eliminan el riesgo de contaminación cruzada por lavado y son preferibles en laboratorios de alto rendimiento."
+      },
+      {
+        "pregunta": "¿Cuál es la medida estándar de una caja Petri?",
+        "respuesta": "La medida estándar en microbiología es de 90 × 15 mm. También existen formatos de 50-60 mm para volúmenes reducidos y de 100-150 mm para micología o ensayos de difusión."
+      },
+      {
+        "pregunta": "¿Se pueden reutilizar las cajas Petri desechables?",
+        "respuesta": "No. El poliestireno se deforma en el autoclave, por lo que estas cajas son de un solo uso. Tras su uso se autoclavan únicamente para descontaminarlas antes de desecharlas."
+      },
+      {
+        "pregunta": "¿Qué medio de cultivo se usa para hongos y levaduras?",
+        "respuesta": "El Agar Sabouraud Dextrosa (SDA), que gracias a su pH ácido (5,6 ± 0,2) favorece el crecimiento de mohos y levaduras."
+      }
     ]
   },
-{
-  "id": 16,
-  "slug": "lavado, secado, laboratorios, miele",
-  "titulo": "Importancia del correcto lavado y secado de material de laboratorio",
-  "resumen": "En el día a día de un laboratorio analítico, clínico o industrial, la precisión de los resultados es la máxima prioridad. Sin embargo, existe un factor crítico que a menudo se pasa por alto y que puede comprometer meses de investigación o auditorías de calidad: la limpieza y el secado del material de vidrio y plástico reutilizable.",
-  "fecha": "2026-11-04",
-  "categoria": "Equipos",
-  "imagen": "img/blog/articulo16.jpg",
-  "lectura": "5 min",
-  "metaDescripcion": "Importancia del correcto lavado y secado de material de laboratorio",
-  "keywords": "lavado, secado, laboratorios, miele, Guayaquil, Labsupply, Ecuador",
+  {
+    "id": 16,
+    "slug": "lavado, secado, laboratorios, miele",
+    "titulo": "Importancia del correcto lavado y secado de material de laboratorio",
+    "resumen": "En el día a día de un laboratorio analítico, clínico o industrial, la precisión de los resultados es la máxima prioridad. Sin embargo, existe un factor crítico que a menudo se pasa por alto y que puede comprometer meses de investigación o auditorías de calidad: la limpieza y el secado del material de vidrio y plástico reutilizable.",
+    "fecha": "2026-11-04",
+    "categoria": "Equipos",
+    "imagen": "img/blog/articulo16.jpg",
+    "lectura": "5 min",
+    "metaDescripcion": "Importancia del correcto lavado y secado de material de laboratorio",
+    "keywords": "lavado, secado, laboratorios, miele, Guayaquil, Labsupply, Ecuador",
     "contenido": [
       {
         "tipo": "titulo",
@@ -2681,7 +2921,7 @@
       },
       {
         "tipo": "parrafo",
-        "texto": "El lavado manual tradicional presenta serias limitaciones en entornos de alta exigencia : " 
+        "texto": "El lavado manual tradicional presenta serias limitaciones en entornos de alta exigencia : "
       },
       {
         "tipo": "lista",
@@ -2698,7 +2938,7 @@
       },
       {
         "tipo": "parrafo",
-        "texto": "Para garantizar la integridad analítica y cumplir con normativas estrictas (como BPL/GLP), los laboratorios modernos migran hacia procesos automatizados estandarizados. En este segmento, las lavadoras de laboratorio Miele Professional (Lavo-Desinfectadoras) se posicionan como el referente técnico mundial." 
+        "texto": "Para garantizar la integridad analítica y cumplir con normativas estrictas (como BPL/GLP), los laboratorios modernos migran hacia procesos automatizados estandarizados. En este segmento, las lavadoras de laboratorio Miele Professional (Lavo-Desinfectadoras) se posicionan como el referente técnico mundial."
       },
       {
         "tipo": "titulo",
@@ -2706,7 +2946,7 @@
       },
       {
         "tipo": "parrafo",
-        "texto": "El material de volumen (pipetas aforadas, matraces aforados, probetas) cuenta con cuellos estrechos difíciles de alcanzar. Miele utiliza sistemas de inyección de caudal directo que introducen la solución de lavado a presión directamente dentro de cada pieza, eliminando incrustaciones en zonas inaccesibles." 
+        "texto": "El material de volumen (pipetas aforadas, matraces aforados, probetas) cuenta con cuellos estrechos difíciles de alcanzar. Miele utiliza sistemas de inyección de caudal directo que introducen la solución de lavado a presión directamente dentro de cada pieza, eliminando incrustaciones en zonas inaccesibles."
       },
       {
         "tipo": "titulo",
@@ -2714,7 +2954,7 @@
       },
       {
         "tipo": "parrafo",
-        "texto": "Los equipos Miele integran bombas dosificadoras de alta precisión para detergentes enzimáticos, ácidos o neutros, ajustando la temperatura exacta según el tipo de residuo (proteínas, grasas, agar, sustancias inorgánicas)." 
+        "texto": "Los equipos Miele integran bombas dosificadoras de alta precisión para detergentes enzimáticos, ácidos o neutros, ajustando la temperatura exacta según el tipo de residuo (proteínas, grasas, agar, sustancias inorgánicas)."
       },
       {
         "tipo": "titulo",
@@ -2722,7 +2962,7 @@
       },
       {
         "tipo": "parrafo",
-        "texto": "El secado es tan importante como el lavado. Miele incorpora tecnología de secado activo mediante aire filtrado HEPA (DryPlus), que elimina la humedad interna del material sin permitir el ingreso de partículas en suspensión del ambiente." 
+        "texto": "El secado es tan importante como el lavado. Miele incorpora tecnología de secado activo mediante aire filtrado HEPA (DryPlus), que elimina la humedad interna del material sin permitir el ingreso de partículas en suspensión del ambiente."
       },
       {
         "tipo": "titulo",
@@ -2730,11 +2970,11 @@
       },
       {
         "tipo": "parrafo",
-        "texto": "En cualquier entorno de laboratorio —ya sea de análisis de control de calidad farmacéutico, investigación biotecnológica, análisis ambiental o petroquímico— la limpieza y el secado del material reutilizable (vidrio de borosilicato 3.3, plástico técnico como PFA/PTFE o cuarzo) es el cimiento de la exactitud analítica." 
+        "texto": "En cualquier entorno de laboratorio —ya sea de análisis de control de calidad farmacéutico, investigación biotecnológica, análisis ambiental o petroquímico— la limpieza y el secado del material reutilizable (vidrio de borosilicato 3.3, plástico técnico como PFA/PTFE o cuarzo) es el cimiento de la exactitud analítica."
       },
       {
         "tipo": "parrafo",
-        "texto": "Un error en la etapa de reacondicionamiento del material invalida los ensayos más avanzados, generando falsos positivos/negativos, desviaciones de especificación (OOS), pérdida de reactivos costosos y horas de trabajo profesional." 
+        "texto": "Un error en la etapa de reacondicionamiento del material invalida los ensayos más avanzados, generando falsos positivos/negativos, desviaciones de especificación (OOS), pérdida de reactivos costosos y horas de trabajo profesional."
       },
       {
         "tipo": "titulo",
@@ -2742,7 +2982,7 @@
       },
       {
         "tipo": "parrafo",
-        "texto": "El lavado manual convencional con detergente común y agua de grifo deja múltiples huellas invisibles que alteran las técnicas analíticas modernas : " 
+        "texto": "El lavado manual convencional con detergente común y agua de grifo deja múltiples huellas invisibles que alteran las técnicas analíticas modernas : "
       },
       {
         "tipo": "titulo",
@@ -2762,7 +3002,7 @@
       },
       {
         "tipo": "parrafo",
-        "texto": "En material volumétrico de precisión (pipetas aforadas clase A, matraces aforados y probetas), la película invisible de grasa o detergente rompe el ángulo de contacto del menisco. Esto altera la tensión superficial del líquido y modifica el volumen real medido, violando las tolerancias de la norma ISO 1042 / ISO 648." 
+        "texto": "En material volumétrico de precisión (pipetas aforadas clase A, matraces aforados y probetas), la película invisible de grasa o detergente rompe el ángulo de contacto del menisco. Esto altera la tensión superficial del líquido y modifica el volumen real medido, violando las tolerancias de la norma ISO 1042 / ISO 648."
       },
       {
         "tipo": "titulo",
@@ -2770,7 +3010,7 @@
       },
       {
         "tipo": "parrafo",
-        "texto": "Aunque el lavado a mano ha sido el método tradicional, presenta deficiencias estructurales incompatibles con los estándares actuales de aseguramiento de calidad:" 
+        "texto": "Aunque el lavado a mano ha sido el método tradicional, presenta deficiencias estructurales incompatibles con los estándares actuales de aseguramiento de calidad:"
       },
       {
         "tipo": "lista",
@@ -2786,7 +3026,7 @@
       },
       {
         "tipo": "parrafo",
-        "texto": "Las termodesinfectadoras y lavadoras de material de vidrio Miele Professional (como las series PG 8583, PG 8593 o sistemas de gran volumen) sustituyen la variabilidad humana por la precisión de la ingeniería alemana." 
+        "texto": "Las termodesinfectadoras y lavadoras de material de vidrio Miele Professional (como las series PG 8583, PG 8593 o sistemas de gran volumen) sustituyen la variabilidad humana por la precisión de la ingeniería alemana."
       },
       {
         "tipo": "titulo",
@@ -2794,7 +3034,7 @@
       },
       {
         "tipo": "parrafo",
-        "texto": "Miele utiliza bastidores con inyectores que conducen el agua y las soluciones de lavado al interior exacto de cada pieza." 
+        "texto": "Miele utiliza bastidores con inyectores que conducen el agua y las soluciones de lavado al interior exacto de cada pieza."
       },
       {
         "tipo": "lista",
@@ -2802,14 +3042,14 @@
           "Lanzas de inyección ajustables para matraces de cuellos estrechos y pipetas volumétricas.",
           "Presión de bomba variable (VarioSpeed) que ajusta la fuerza del flujo según la fragilidad o el nivel de suciedad de la carga, previniendo la rotura de la cristalería fina."
         ]
-      },      
+      },
       {
         "tipo": "titulo",
         "texto": "B. Ciclos Multietapa Adaptados al Tipo de Residuo"
       },
       {
         "tipo": "parrafo",
-        "texto": "El ciclo de lavado automatizado Miele no es un simple enjuague; es un proceso químico-físico dividido en fases:" 
+        "texto": "El ciclo de lavado automatizado Miele no es un simple enjuague; es un proceso químico-físico dividido en fases:"
       },
       {
         "tipo": "lista",
@@ -2826,7 +3066,7 @@
       },
       {
         "tipo": "parrafo",
-        "texto": "El secado al aire ambiental es una de las principales fuentes de recontaminación por partículas en suspensión." 
+        "texto": "El secado al aire ambiental es una de las principales fuentes de recontaminación por partículas en suspensión."
       },
       {
         "tipo": "lista",
@@ -2846,9 +3086,247 @@
         "tipo": "parrafo",
         "texto": "¿Busca renovar el inventario de su laboratorio? Revise nuestro <a href='productos.html'>catálogo de productos</a>, equipe su laboratorio con tecnología de vanguardia en Ecuador."
       }
+    ],
+    "faq": [
+      {
+        "pregunta": "¿Por qué el lavado manual no es suficiente en laboratorios analíticos?",
+        "respuesta": "Porque no es reproducible ni trazable, no limpia bien el interior de geometrías estrechas como pipetas y matraces aforados, y puede dejar trazas de detergente que interfieren en técnicas como HPLC o cultivos celulares."
+      },
+      {
+        "pregunta": "¿Cómo afectan los residuos de detergente al material volumétrico?",
+        "respuesta": "La película invisible de grasa o detergente altera el menisco y la tensión superficial del líquido, modificando el volumen medido y saliéndose de las tolerancias del material."
+      },
+      {
+        "pregunta": "¿Qué agua se debe usar en el enjuague final del material?",
+        "respuesta": "Agua purificada, desionizada (DI) u obtenida por ósmosis inversa (RO), para no dejar sales ni manchas minerales."
+      },
+      {
+        "pregunta": "¿Qué es el sistema de secado DryPlus de Miele?",
+        "respuesta": "Es un secado activo con aire caliente filtrado por un filtro HEPA H14, que se inyecta dentro de la cámara y de cada pieza para secar el material sin dejar marcas de agua ni partículas de polvo."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "slug": "eter, laboratorio, usos, aplicaciones, Fisher, E1394",
+    "titulo": "Usos principales del eter de petroleo en el laboratorio.",
+    "resumen": "En los laboratorios de investigación, análisis químico y control de calidad, contar con disolventes adecuados es fundamental para desarrollar procedimientos confiables y obtener resultados precisos. Entre los productos utilizados en estos entornos se encuentra el Éter de Petróleo Fisher E1394, un disolvente orgánico de naturaleza no polar que ofrece diversas aplicaciones en procesos de extracción, separación, purificación y limpieza.",
+    "fecha": "2026-12-06",
+    "categoria": "Reactivos",
+    "imagen": "img/blog/articulo17.jpg",
+    "lectura": "5 min",
+    "metaDescripcion": "Éter de Petróleo Fisher E1394: un disolvente esencial para diferentes aplicaciones de laboratorio",
+    "keywords": "eter, laboratorio, usos, aplicaciones, Fisher, E1394, Guayaquil, Labsupply, Ecuador",
+    "contenido": [
+      {
+        "tipo": "parrafo",
+        "texto": "El Éter de Petróleo Fisher E1394 es una alternativa de interés para laboratorios que requieren un disolvente capaz de interactuar con sustancias liposolubles, como grasas, aceites, ceras y determinados compuestos orgánicos."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Su utilización en diferentes procedimientos de laboratorio lo convierte en un reactivo relevante para actividades de investigación científica, análisis de muestras y procesos experimentales."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "En este artículo conoceremos sus principales aplicaciones, características generales y aspectos que deben considerarse durante su manipulación."
+      },
+      {
+        "tipo": "titulo",
+        "texto": "¿Qué es el Éter de Petróleo Fisher E1394?"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "<strong>El Éter de Petróleo Fisher E1394</strong> es un disolvente orgánico perteneciente a la familia de los hidrocarburos alifáticos ligeros. Se caracteriza por su baja polaridad, volatilidad y capacidad para disolver diferentes sustancias orgánicas, especialmente aquellas de naturaleza no polar."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Aunque su nombre puede generar confusión, el éter de petróleo no es un éter desde el punto de vista de su clasificación química, sino una mezcla de hidrocarburos derivados del petróleo."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Entre sus propiedades generales destacan : "
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "<strong>Contaminación cruzada : </strong>El uso repetido de cepillos, esponjas o soluciones limpiadoras puede transferir residuos de una muestra a otra.",
+          "<strong>Falta de reproducibilidad : </strong>La presión del agua, la temperatura y la concentración de detergente varían según el operador.",
+          "<strong>Riesgo de rotura y accidentes : </strong>La manipulación manual de matraz, pipetas y tubos incrementa la probabilidad de cortes o exposición a reactivos peligrosos.",
+          "<strong>Secado deficiente : </strong>El secado al aire en gradillas expone el material al polvo ambiental y deja marcas de agua desmineralizada que interfieren en lecturas óptimas."
+        ]
+      },
+      {
+        "tipo": "titulo",
+        "texto": "Termodesinfectadoras Miele Professional: La Evolución Estándar en el Laboratorio"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Para garantizar la integridad analítica y cumplir con normativas estrictas (como BPL/GLP), los laboratorios modernos migran hacia procesos automatizados estandarizados. En este segmento, las lavadoras de laboratorio Miele Professional (Lavo-Desinfectadoras) se posicionan como el referente técnico mundial."
+      },
+      {
+        "tipo": "titulo",
+        "texto": "1. Inyección Directa y Limpieza de Geometrías Complejas"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "El material de volumen (pipetas aforadas, matraces aforados, probetas) cuenta con cuellos estrechos difíciles de alcanzar. Miele utiliza sistemas de inyección de caudal directo que introducen la solución de lavado a presión directamente dentro de cada pieza, eliminando incrustaciones en zonas inaccesibles."
+      },
+      {
+        "tipo": "titulo",
+        "texto": "2. Control Preciso de Temperatura y Dosificación"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Los equipos Miele integran bombas dosificadoras de alta precisión para detergentes enzimáticos, ácidos o neutros, ajustando la temperatura exacta según el tipo de residuo (proteínas, grasas, agar, sustancias inorgánicas)."
+      },
+      {
+        "tipo": "titulo",
+        "texto": "3. Secado Activo EcoDry y DryPlus (HEPA)"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "El secado es tan importante como el lavado. Miele incorpora tecnología de secado activo mediante aire filtrado HEPA (DryPlus), que elimina la humedad interna del material sin permitir el ingreso de partículas en suspensión del ambiente."
+      },
+      {
+        "tipo": "titulo",
+        "texto": "La Importancia Crítica del Correcto Lavado y Secado del Material de Laboratorio"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "En cualquier entorno de laboratorio —ya sea de análisis de control de calidad farmacéutico, investigación biotecnológica, análisis ambiental o petroquímico— la limpieza y el secado del material reutilizable (vidrio de borosilicato 3.3, plástico técnico como PFA/PTFE o cuarzo) es el cimiento de la exactitud analítica."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Un error en la etapa de reacondicionamiento del material invalida los ensayos más avanzados, generando falsos positivos/negativos, desviaciones de especificación (OOS), pérdida de reactivos costosos y horas de trabajo profesional."
+      },
+      {
+        "tipo": "titulo",
+        "texto": "1. El Impacto Fisicoquímico de los Contaminantes en la Cristalería"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "El lavado manual convencional con detergente común y agua de grifo deja múltiples huellas invisibles que alteran las técnicas analíticas modernas : "
+      },
+      {
+        "tipo": "titulo",
+        "texto": "A. Interferencias en Instrumental Analítico de Alta Sensibilidad"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "<strong>HPLC / UHPLC / GC-MS : </strong>Las trazas de materia orgánica o surfactantes de lavaplatos comunes actúan como picos fantasma (ghost peaks) en los cromatogramas, distorsionando la línea base y enmascarando analitos de interés a niveles de ppm o ppb.",
+          "<strong>Espectrofotometría UV-Vis y Absorción Atómica (AA) : </strong>Los depósitos calcáreos del agua no desmineralizada y las películas tensoactivas alteran la absorbancia y transmitancia de las cubetas de cuarzo y matraces, arrojando lecturas erróneas.",
+          "<strong>Cultivos Celulares y Microbiología : </strong>Residuos de detergentes iónicos o alcalinos alteran el pH del medio y causan citotoxicidad, inhibiendo el crecimiento celular o bacteriano."
+        ]
+      },
+      {
+        "tipo": "titulo",
+        "texto": "B. Alteración del Volumen Nominativo"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "En material volumétrico de precisión (pipetas aforadas clase A, matraces aforados y probetas), la película invisible de grasa o detergente rompe el ángulo de contacto del menisco. Esto altera la tensión superficial del líquido y modifica el volumen real medido, violando las tolerancias de la norma ISO 1042 / ISO 648."
+      },
+      {
+        "tipo": "titulo",
+        "texto": "2. Limitaciones del Lavado Manual frente a las Exigencias de Calidad (GLP / GMP)"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Aunque el lavado a mano ha sido el método tradicional, presenta deficiencias estructurales incompatibles con los estándares actuales de aseguramiento de calidad:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "<strong>Falta de Trazabilidad y Registro : </strong>El lavado manual no se puede validar ni auditar. No existe un registro reproducible de la temperatura alcanzada, la concentración de detergente ni el tiempo de contacto.",
+          "<strong>Geometrías Complejas e Inaccesibles : </strong>Tubos de ensayo estrechos, pipetas Pasteur, viscosímetros, cuellos de matraces y columnas de destilación no pueden ser limpiados eficazmente en su interior con cepillos mecánicos.",
+          "<strong>Peligro Operativo para el Personal : </strong>La manipulación constante de material frágil impregnado con solventes, ácidos, bases o agentes patógenos representa un riesgo elevado de cortes, proyecciones químicas y biocontaminación."
+        ]
+      },
+      {
+        "tipo": "titulo",
+        "texto": "3. Soluciones Tecnológicas Miele Professional para el Acondicionamiento de Laboratorio"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Las termodesinfectadoras y lavadoras de material de vidrio Miele Professional (como las series PG 8583, PG 8593 o sistemas de gran volumen) sustituyen la variabilidad humana por la precisión de la ingeniería alemana."
+      },
+      {
+        "tipo": "titulo",
+        "texto": "A. Sistema de Inyección Directa y Cestas Modulares (EasyClean)"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "Miele utiliza bastidores con inyectores que conducen el agua y las soluciones de lavado al interior exacto de cada pieza."
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "Lanzas de inyección ajustables para matraces de cuellos estrechos y pipetas volumétricas.",
+          "Presión de bomba variable (VarioSpeed) que ajusta la fuerza del flujo según la fragilidad o el nivel de suciedad de la carga, previniendo la rotura de la cristalería fina."
+        ]
+      },
+      {
+        "tipo": "titulo",
+        "texto": "B. Ciclos Multietapa Adaptados al Tipo de Residuo"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "El ciclo de lavado automatizado Miele no es un simple enjuague; es un proceso químico-físico dividido en fases:"
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "<strong>Pre-lavado en frío : </strong>Elimina restos de azúcares, sales solubles y proteínas antes de su desnaturalización por calor.",
+          "<strong>Lavado principal alcalino/enzimático (hasta 93 °C) : </strong>Emulsiona grasas, disuelve compuestos orgánicos y desnaturaliza biomoléculas.",
+          "<strong>Neutralización ácida : </strong>Elimina residuos alcalinos y elimina manchas minerales de agua dura.",
+          "<strong>Enjuague final con agua purificada (DI / RO) : </strong>Elimina cualquier traza de reactivo previo."
+        ]
+      },
+      {
+        "tipo": "titulo",
+        "texto": "C. Secado Activo Avanzado: EcoDry y DryPlus (Filtración HEPA H14)"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "El secado al aire ambiental es una de las principales fuentes de recontaminación por partículas en suspensión."
+      },
+      {
+        "tipo": "lista",
+        "items": [
+          "<strong>DryPlus (Secado por Aire Caliente Inyectado) : </strong>El aire exterior es absorbido, calentado y filtrado a través de un filtro absoluto HEPA H14 (eficiencia >= 99.995%). Este aire ultrapuro es forzado tanto al interior de la cámara como al interior de la cristalería a través de los mismos inyectores de lavado, logrando un secado total de cuellos estrechos sin dejar marcas de agua ni polvo."
+        ]
+      },
+      {
+        "tipo": "titulo",
+        "texto": "Conclusión"
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "El correcto lavado y secado del material de laboratorio no es una tarea secundaria; es la primera línea de defensa para la validez de los resultados. Apostar por la tecnología de lavado automatizado Miele Professional asegura la repetibilidad analítica, prolonga la vida útil de la cristalería y protege la inversión en investigación y desarrollo."
+      },
+      {
+        "tipo": "parrafo",
+        "texto": "¿Busca renovar el inventario de su laboratorio? Revise nuestro <a href='productos.html'>catálogo de productos</a>, equipe su laboratorio con tecnología de vanguardia en Ecuador."
+      }
+    ],
+    "faq": [
+      {
+        "pregunta": "",
+        "respuesta": ""
+      },
+      {
+        "pregunta": "",
+        "respuesta": ""
+      },
+      {
+        "pregunta": "",
+        "respuesta": ""
+      },
+      {
+        "pregunta": "",
+        "respuesta": ""
+      }
     ]
   }
-]    
-
-
-
+]
